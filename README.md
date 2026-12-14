@@ -17,3 +17,6 @@ Standalone hip files (not packaged tools) showing various techniques.
 - **[Copy Parms To Other Node:](/copy-parms-to-other-node/)** A Python script to copy a parm or all parms in source parm folder from source node to the destination node.
 - **[Texture Frequency Equalizer COP HDA:](/texture-frequency-equalizer-cop/)** A Houdini Digital Asset (HDA) for the COP level that allows you to art-direct the 
 "lens texture" and modulation transfer function (MTF) of your images.
+
+## Misc.
+- **[Houdini 22.0.466 Node Info Pane Bug Fix Package:](/monkeypatch-22.0.466-nodeinfo/)** A Houdini package to "monkey patch" a fix for the 22.0.466 bug where previewing the node info pane in a stream with a non-scalar VDB causes it to freeze and/or not update.

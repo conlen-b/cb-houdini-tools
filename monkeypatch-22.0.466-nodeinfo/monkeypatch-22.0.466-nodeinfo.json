@@ -1,0 +1,16 @@
+{
+    "enable" : "'true' == 'true' and houdini_version == '22.0.466'",
+    "show" : true,
+    "load_package_once" : true,
+    "env": [
+        {
+            "MONKEYPATCH_NODE_INFO": "$HOUDINI_PACKAGE_PATH/monkeypatch-22.0.466-nodeinfo"
+        },
+        {
+            "HOUDINI_PATH": "$MONKEYPATCH_NODE_INFO"
+        },
+        {
+            "PYTHONPATH": "$MONKEYPATCH_NODE_INFO"
+        }
+    ]
+}
