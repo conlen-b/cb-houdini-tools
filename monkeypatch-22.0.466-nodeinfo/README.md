@@ -1,4 +1,6 @@
 # **[Houdini 22.0.466 Node Info Pane Bug Fix Package](./sop_cb_align_with_oriented_bounding_box.1.0.hdalc)**
+<img src="./docs/monkey-patch-bug.jpg" alt="Thumbnail" />
+
 A Houdini package to "monkey patch" in a fix for the H22.0.466 bug where previewing the node info pane in a stream with a non-scalar VDB causes the pane to freeze and/or not update.
 
 In Houdini 22.0.466, the node info pane errors when a stream has a vector/nonscalar VDB in it, because it tries to call ``round()`` on the tuple which fails.
